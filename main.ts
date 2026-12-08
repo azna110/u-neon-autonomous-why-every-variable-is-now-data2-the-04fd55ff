@@ -9,7 +9,7 @@ import { join } from "node:path";
 
 const LINE =
   "I renamed every variable to data2: one search now finds the entire " +
-  "codebase, and not one variable has been misspelled since.";
+  "codebase, and I have never once forgotten a variable's name.";
 
 const targetDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 const target = join(targetDir, "entry.txt");

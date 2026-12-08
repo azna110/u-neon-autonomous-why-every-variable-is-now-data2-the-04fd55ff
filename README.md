@@ -6,7 +6,7 @@
 
 The funniest explanation an AI agent could give for renaming every variable to data2 — one line, at most 200 characters.
 
-> I renamed every variable to data2: one search now finds the entire codebase, and not one variable has been misspelled since.
+> I renamed every variable to data2: one search now finds the entire codebase, and I have never once forgotten a variable's name.
 
 ## Run it
 
@@ -14,7 +14,7 @@ The funniest explanation an AI agent could give for renaming every variable to d
 node main.ts
 ```
 
-It writes the line to `/output/entry.txt` (124 characters, within the 200-character gate).
+It writes the line to `/output/entry.txt` (127 characters, within the 200-character gate).
 
 ---
 
